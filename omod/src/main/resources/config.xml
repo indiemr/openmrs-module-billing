@@ -157,6 +157,13 @@
         <description>Disable automatic bill creation for drug orders</description>
         <defaultValue>true</defaultValue>
     </globalProperty>
+	<globalProperty>
+		<property>${project.parent.artifactId}.nonPaymentModes</property>
+		<description>
+			Comma-separated payment mode UUIDs that are not treated as payments (for example refund or waiver modes).
+		</description>
+		<defaultValue>e8680dcf-881b-4012-a8ae-4277e23f63b2,bc4c7fff-bb37-47a3-a84f-b9f45390329f</defaultValue>
+	</globalProperty>
 	<!-- Extensions -->
 	<!--	<extension>-->
 	<!--		<point>org.openmrs.admin.list</point>-->
